@@ -1,0 +1,1 @@
+I am a fourth-year undergraduate physics student interested in using numerical methods to study frustrated quantum manybody systems and topological phases. Beyond research, I enjoy exploring problems in classical physics and learning about physics pedagogy. I also like to read some classical literature in my free time.
