@@ -11,12 +11,6 @@
 
 \insertprofile{zaletel}{Mike Zaletel}{https://physics.berkeley.edu/people/faculty/mike-zaletel}{mikezaletel (at) berkeley.edu}
 
-## Postdocs
-
-\insertprofile{ruihua_fan}{Ruihua Fan}{/members/ruihua_fan}{ruihua_fan (at) berkeley.edu}
-\insertprofile{ethan_lake}{Ethan Lake}{https://ethanlake.github.io/index.html}{elake (at) berkeley.edu}
-\insertprofile{zhihuan_dong}{Zhihuan Dong}{/members/zhihuan_dong}{ (at) berkeley.edu}
-
 ## Grad Students
 
 \insertprofile{gabriel_woolls}{Gabriel Woolls}{/members/gabriel_woolls}{gwoolls (at) berkeley.edu}
@@ -38,6 +32,9 @@
 [link to xyz mini-website?](/members/xyz)
 -->
 *Postdocs:* \\
+[Ruihua Fan](/members/ruihua_fan) \\
+[Ethan Lake](https://ethanlake.github.io/index.html) \\
+[Zhihuan Dong](/members/zhihuan_dong) \\
 [Yantao Wu](/members/wu) (2021-2024) - Assistant Professor, Institute of Physics, Chinese Academy of Sciences \\
 [Zhehao Dai](/members/dai) (2020-2024) - Assistant Professor, University of Pittsburgh \\
 [Jong Yeon Lee](https://physics.illinois.edu/people/directory/profile/jongyeon) (2023-2024) - Assistant Professor, University of Illinois Urbana-Champaign \\
