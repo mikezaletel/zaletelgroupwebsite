@@ -38,7 +38,7 @@ Defining prepath for my website
 @@row
 @@container
 ~~~
-<img class="left" src="/assets/member_profile/!#1/picture.jpg" alt="profile picture"  style="width:30%;height:auto;">
+<img class="left roster-headshot" data-member="!#1" src="/assets/member_profile/!#1/picture.jpg" alt="profile picture"  style="width:30%;height:auto;">
 ~~~
 @@
 [**!#2**](!#3)
