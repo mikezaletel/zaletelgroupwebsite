@@ -26,7 +26,7 @@ jobs:
     - name: Install Julia
       uses: julia-actions/setup-julia@v1
       with:
-        version: 1.9.1 # Lastest version at June 2023
+        version: '1.10.14' # Julia 1.10 LTS
     # NOTE
     #   The steps below ensure that NodeJS and Franklin are loaded then it
     #   installs highlight.js which is needed for the prerendering step
